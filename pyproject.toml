@@ -1,0 +1,23 @@
+[project]
+name = "persistent-memory-agent-agno"
+version = "0.1.0"
+description = "AI agents with persistent, agentic memory using the Agno framework and Nebius AI Studio models."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Tirth Rank" }]
+keywords = ["agno", "nebius", "ai-agents", "memory", "deepseek", "llm"]
+dependencies = [
+    "agno>=1.8.0,<2.0.0",
+    "openai>=1.60.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.7.0",
+    "sqlalchemy>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://tirth1263.github.io/persistent-memory-agent-agno/"
+Repository = "https://github.com/tirth1263/persistent-memory-agent-agno"
+
+[tool.uv]
+package = false
